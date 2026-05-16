@@ -257,10 +257,6 @@ Each medication must end with a comma if another medication comes after it:
 
 After adding or editing medication data, rebuild the app:
 
-```text
-Build → Clean Project
-Build → Rebuild Project
-```
 
 ---
 

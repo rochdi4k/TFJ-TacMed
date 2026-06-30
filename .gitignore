@@ -21,6 +21,10 @@ Thumbs.db
 *.apk
 *.aab
 
-# Keystore files - never upload release keys
+# Signing keys - never upload these
 *.jks
 *.keystore
+
+# Temporary files
+*.tmp
+*.bak
